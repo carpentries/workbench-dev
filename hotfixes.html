@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.12.3">
+<meta name="generator" content="quarto-1.12.4">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -101,10 +101,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-c65da67e2ccd7271deb104e05bb4b4d6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-837c7d2894064223c5fe8cd064444c41.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-75ef8e9eced999182fb2906e02edf624.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-b1ae9875342df49f73a6ac6d3edff674.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -326,7 +326,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./hotfixes.html" class="sidebar-item-text sidebar-link active">
+  <a href="./hotfixes.html" class="sidebar-item-text sidebar-link active" aria-current="page">
  <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Releasing Hotfixes</span></span></a>
   </div>
 </li>
@@ -400,7 +400,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
-  <li><a href="#step-1-create-a-fix-and-pull-request" id="toc-step-1-create-a-fix-and-pull-request" class="nav-link active" data-scroll-target="#step-1-create-a-fix-and-pull-request"><span class="header-section-number">16.1</span> Step 1: Create a Fix and Pull Request</a></li>
+  <li><a href="#step-1-create-a-fix-and-pull-request" id="toc-step-1-create-a-fix-and-pull-request" class="nav-link active" aria-current="location" data-scroll-target="#step-1-create-a-fix-and-pull-request"><span class="header-section-number">16.1</span> Step 1: Create a Fix and Pull Request</a></li>
   <li><a href="#step-2-run-integration-test-bump-the-version-and-add-a-tag" id="toc-step-2-run-integration-test-bump-the-version-and-add-a-tag" class="nav-link" data-scroll-target="#step-2-run-integration-test-bump-the-version-and-add-a-tag"><span class="header-section-number">16.2</span> Step 2: Run Integration Test, Bump the Version and Add a Tag</a></li>
   <li><a href="#step-3-release-the-patch" id="toc-step-3-release-the-patch" class="nav-link" data-scroll-target="#step-3-release-the-patch"><span class="header-section-number">16.3</span> Step 3: Release the Patch</a></li>
   <li><a href="#step-4-resolve-conflicts-and-merge" id="toc-step-4-resolve-conflicts-and-merge" class="nav-link" data-scroll-target="#step-4-resolve-conflicts-and-merge"><span class="header-section-number">16.4</span> Step 4: Resolve Conflicts and Merge</a></li>
@@ -735,8 +735,14 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
           if (!link.classList.contains('no-external-icon')) {
           }
         }
-        if (opensNewContext(link)) {
-          describeNewWindow(link);
+      }
+      // Describe every link that opens a new tab, including the navigation
+      // links the selector above leaves without an external icon. Dropdown
+      // toggles open their menu instead of following the link.
+      var allLinks = (root || window.document).querySelectorAll('a[href]:not([data-bs-toggle="dropdown"])');
+      for (var j = 0; j < allLinks.length; j++) {
+        if (opensNewContext(allLinks[j])) {
+          describeNewWindow(allLinks[j]);
         }
       }
       };
