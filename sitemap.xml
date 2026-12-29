@@ -2,98 +2,98 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://carpentries.github.io/workbench-dev/index.html</loc>
-    <lastmod>2026-12-22T00:02:53.004Z</lastmod>
+    <lastmod>2026-12-29T00:02:45.556Z</lastmod>
   </url>
   <url>
     <loc>https://carpentries.github.io/workbench-dev/intro.html</loc>
-    <lastmod>2026-12-22T00:02:53.004Z</lastmod>
+    <lastmod>2026-12-29T00:02:45.556Z</lastmod>
   </url>
   <url>
     <loc>https://carpentries.github.io/workbench-dev/setup.html</loc>
-    <lastmod>2026-12-22T00:02:53.020Z</lastmod>
+    <lastmod>2026-12-29T00:02:45.570Z</lastmod>
   </url>
   <url>
     <loc>https://carpentries.github.io/workbench-dev/docker-quick-start.html</loc>
-    <lastmod>2026-12-22T00:02:53.003Z</lastmod>
+    <lastmod>2026-12-29T00:02:45.555Z</lastmod>
   </url>
   <url>
     <loc>https://carpentries.github.io/workbench-dev/docker.html</loc>
-    <lastmod>2026-12-22T00:02:53.003Z</lastmod>
+    <lastmod>2026-12-29T00:02:45.555Z</lastmod>
   </url>
   <url>
     <loc>https://carpentries.github.io/workbench-dev/testing.html</loc>
-    <lastmod>2026-12-22T00:02:53.020Z</lastmod>
+    <lastmod>2026-12-29T00:02:45.571Z</lastmod>
   </url>
   <url>
     <loc>https://carpentries.github.io/workbench-dev/flow.html</loc>
-    <lastmod>2026-12-22T00:02:53.003Z</lastmod>
+    <lastmod>2026-12-29T00:02:45.556Z</lastmod>
   </url>
   <url>
     <loc>https://carpentries.github.io/workbench-dev/features.html</loc>
-    <lastmod>2026-12-22T00:02:53.003Z</lastmod>
+    <lastmod>2026-12-29T00:02:45.555Z</lastmod>
   </url>
   <url>
     <loc>https://carpentries.github.io/workbench-dev/sandpaper/intro.html</loc>
-    <lastmod>2026-12-22T00:02:53.016Z</lastmod>
+    <lastmod>2026-12-29T00:02:45.567Z</lastmod>
   </url>
   <url>
     <loc>https://carpentries.github.io/workbench-dev/sandpaper/testing.html</loc>
-    <lastmod>2026-12-22T00:02:53.020Z</lastmod>
+    <lastmod>2026-12-29T00:02:45.570Z</lastmod>
   </url>
   <url>
     <loc>https://carpentries.github.io/workbench-dev/sandpaper/global-state.html</loc>
-    <lastmod>2026-12-22T00:02:53.015Z</lastmod>
+    <lastmod>2026-12-29T00:02:45.566Z</lastmod>
   </url>
   <url>
     <loc>https://carpentries.github.io/workbench-dev/sandpaper/package-cache.html</loc>
-    <lastmod>2026-12-22T00:02:53.016Z</lastmod>
+    <lastmod>2026-12-29T00:02:45.567Z</lastmod>
   </url>
   <url>
     <loc>https://carpentries.github.io/workbench-dev/sandpaper/building-html.html</loc>
-    <lastmod>2026-12-22T00:02:53.014Z</lastmod>
+    <lastmod>2026-12-29T00:02:45.565Z</lastmod>
   </url>
   <url>
     <loc>https://carpentries.github.io/workbench-dev/pegboard/intro.html</loc>
-    <lastmod>2026-12-22T00:02:53.004Z</lastmod>
+    <lastmod>2026-12-29T00:02:45.557Z</lastmod>
   </url>
   <url>
     <loc>https://carpentries.github.io/workbench-dev/varnish/intro.html</loc>
-    <lastmod>2026-12-22T00:02:53.020Z</lastmod>
+    <lastmod>2026-12-29T00:02:45.571Z</lastmod>
   </url>
   <url>
     <loc>https://carpentries.github.io/workbench-dev/releases.html</loc>
-    <lastmod>2026-12-22T00:02:53.004Z</lastmod>
+    <lastmod>2026-12-29T00:02:45.557Z</lastmod>
   </url>
   <url>
     <loc>https://carpentries.github.io/workbench-dev/hotfixes.html</loc>
-    <lastmod>2026-12-22T00:02:53.003Z</lastmod>
+    <lastmod>2026-12-29T00:02:45.556Z</lastmod>
   </url>
   <url>
     <loc>https://carpentries.github.io/workbench-dev/remote/intro.html</loc>
-    <lastmod>2026-12-22T00:02:53.004Z</lastmod>
+    <lastmod>2026-12-29T00:02:45.557Z</lastmod>
   </url>
   <url>
     <loc>https://carpentries.github.io/workbench-dev/remote/deploy.html</loc>
-    <lastmod>2026-12-22T00:02:53.004Z</lastmod>
+    <lastmod>2026-12-29T00:02:45.557Z</lastmod>
   </url>
   <url>
     <loc>https://carpentries.github.io/workbench-dev/remote/pull-request.html</loc>
-    <lastmod>2026-12-22T00:02:53.012Z</lastmod>
+    <lastmod>2026-12-29T00:02:45.563Z</lastmod>
   </url>
   <url>
     <loc>https://carpentries.github.io/workbench-dev/summary.html</loc>
-    <lastmod>2026-12-22T00:02:53.020Z</lastmod>
+    <lastmod>2026-12-29T00:02:45.571Z</lastmod>
   </url>
   <url>
     <loc>https://carpentries.github.io/workbench-dev/references.html</loc>
-    <lastmod>2026-12-22T00:02:53.004Z</lastmod>
+    <lastmod>2026-12-29T00:02:45.557Z</lastmod>
   </url>
   <url>
     <loc>https://carpentries.github.io/workbench-dev/sop.html</loc>
-    <lastmod>2026-12-22T00:02:53.020Z</lastmod>
+    <lastmod>2026-12-29T00:02:45.570Z</lastmod>
   </url>
   <url>
     <loc>https://carpentries.github.io/workbench-dev/flight-rules.html</loc>
-    <lastmod>2026-12-22T00:02:53.003Z</lastmod>
+    <lastmod>2026-12-29T00:02:45.556Z</lastmod>
   </url>
 </urlset>
